@@ -1,20 +1,21 @@
 # 🧠 TP SQL – Étudiants, Formations & Examens
 
 ## 🎯 Objectif
+
 S'exercer aux jointures SQL avec 3 tables liées entre elles.
 
 ---
 
 ## 🚀 Consignes pour démarrer
 
-- **Forkez ce dépôt** sur votre compte GitHub avant de commencer le TP.  
+- **Forkez ce dépôt** sur votre compte GitHub avant de commencer le TP.
 - Clonez votre fork en local pour travailler dessus.
 
 ## 📝 Consignes pour le rendu
 
-- Écrivez toutes vos réponses aux questions dans un **seul fichier SQL** `reponses.sql`.  
-- Commentez clairement chaque requête avec le numéro de la question correspondante.  
-- Testez vos requêtes avant de soumettre.  
+- Écrivez toutes vos réponses aux questions dans un **seul fichier SQL** `reponses.sql`.
+- Commentez clairement chaque requête avec le numéro de la question correspondante.
+- Testez vos requêtes avant de soumettre.
 - Une fois terminé, poussez votre fichier SQL sur le dépôt Git du TP.
 
 ---
@@ -92,4 +93,3 @@ Vous pouvez consulter le diagramme du MLD pour mieux visualiser les relations en
 17. Lister les étudiants ayant obtenu une note supérieure à 15 à au moins un examen.
 
 ---
-
